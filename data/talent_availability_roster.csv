@@ -1,0 +1,13 @@
+roster_id,talent_name,role,available_from,available_to,blackout_dates,conflict_reason,conflict_with_project,priority_attachment,contact,notes
+ROST-001,Maya Chen,Detective Alana Reeves,2026-03-01,2026-04-15,2026-03-21;2026-03-22,Personal — family commitment,,Lead,maya.chen@artistsmgmt.com,Blackout conflicts with Scene 47 (2026-03-21); needs reschedule or waiver
+ROST-002,James Okafor,Marcus Hale,2026-02-25,2026-03-25,2026-03-30 to 2026-04-05,Other project — guest arc on streaming series,North Shore S2,Supporting,j.okafor@talentco.com,Available_to ends Mar 25 but Scene 44 needs him Apr 8 — CONFLICT
+ROST-003,Lena Voss,Innkeeper Sylvia Marsh,2026-03-01,2026-03-31,,Possible theatre callback week of Mar 29,Harbor Stage — The Tempest,Day Player,lena.voss@gmail.com,Blackout dates blank but conflict_reason noted — ambiguous availability
+ROST-004,Rico Delgado,Dock Enforcer / Stunt Performer,2026-03-01,2026-03-31,2026-03-19,Medical — physio recovery day,,Day Player,rico.delgado@stuntguild.com,Available for Scene 47 if recovery day moved
+ROST-005,Patricia Ng,Judge Harrington,2026-03-10,2026-03-20,2026-03-18,Personal,,Day Player,png@castingoffice.com,All courthouse scenes must land within window
+ROST-006,Young Maya stand-in,Alana Reeves age 10,2026-03-05,2026-03-20,2026-03-12;2026-03-13,School — standardized testing,,Day Player,parent.guardian@email.com,Scene 8 still TBD; minor work permit expires Mar 31
+ROST-007,Maya Chen stand-in,Photo double — Detective Reeves,2026-03-01,2026-04-15,2026-03-21,Unavailable — same day as principal,,Supporting,standins@production.com,Duplicate coverage entry; overlaps Maya blackout on Scene 47 date
+ROST-008,Maya Chen stand-in,Photo double — lighting rehearsal only,2026-03-01,2026-04-15,,,,Supporting,standins@production.com,"Second roster entry for same stand-in — overlapping windows, data hygiene issue"
+ROST-009,Dr. Helen Park,Medical Examiner,2026-03-15,2026-03-22,,,,Day Player,hpark@casting.com,Scene cut; row retained from early casting board
+ROST-010,Harbor BG Tier-1,Background — Harbor Festival,2026-03-27,2026-03-27,,,,Day Player,extras@portmerrittcasting.com,80 bodies confirmed for Scene 41
+ROST-011,James Okafor,Marcus Hale — pickup day contingency,2026-04-06,2026-04-10,2026-04-08,Travel — returns from North Shore set late Apr 7,North Shore S2,Supporting,j.okafor@talentco.com,Second roster row for James; blackout on Scene 44 date itself
+ROST-012,Maya Chen,Detective Alana Reeves — press availability,2026-04-20,2026-04-25,,Press tour — studio mandated,Harbor Lights publicity,Lead,maya.chen@artistsmgmt.com,Post-wrap; separate from production shoot availability

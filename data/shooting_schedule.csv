@@ -1,0 +1,36 @@
+schedule_id,scene_number,scene_description,pages,int_ext,day_night,location_name,location_address,shoot_date,call_time,estimated_wrap,cast_required,equipment_notes,status
+SCH-001,1,Harbor at dawn — establishing wide,0.5,EXT,DAY,Harbor Promenade,"100 Harbor Way, Port Merritt, CA",2026-03-02,05:30,11:00,,"Drone, long lens, ND filters",Completed
+SCH-002,3,Maya arrives at Cliffside Inn,1.25,EXT,DAY,Cliffside Inn,"44 Ocean Bluff Rd, Port Merritt, CA",2026-03-03,07:00,14:00,Maya Chen,"Steadicam, reflector boards",Completed
+SCH-003,4,Maya checks in — lobby confrontation,2,INT,DAY,Cliffside Inn,"44 Ocean Bluff Rd, Port Merritt, CA",2026-03-03,14:30,19:00,"Maya Chen, Lena Voss",Interior LED panel kit,Completed
+SCH-004,6,James meets informant at courthouse steps,1.5,EXT,DAY,Downtown Courthouse,"200 Civic Center Dr, Port Merritt, CA",2026-03-04,08:00,13:30,James Okafor,"Wireless lavs, 2-camera handheld",Completed
+SCH-005,8,Flashback — childhood on the pier,0.75,EXT,DAY,Pier 9 Warehouse,"9 Pier Lane, Port Merritt, CA",,09:00,12:00,Young Maya stand-in,Vintage lens package,TBD
+SCH-006,10,Night stakeout — Maya watches warehouse,1,EXT,NIGHT,Pier 9 Warehouse,"9 Pier Lane, Port Merritt, CA",2026-03-06,18:00,23:30,Maya Chen,"Low-light primes, rain cover",Completed
+SCH-007,12,Maya discovers shipping manifest,2.25,INT,DAY,Pier 9 Warehouse,"9 Pier Lane, Port Merritt, CA",2026-03-09,07:30,16:00,"Maya Chen, James Okafor",Crane for overhead reveal,Completed
+SCH-008,12A,Maya discovers manifest — insert CU,0.25,INT,DAY,Pier 9 Warehouse,"9 Pier Lane, Port Merritt, CA",2026-03-10,10:00,11:30,Maya Chen,"Macro lens, tabletop rig",Completed
+SCH-009,14,Court filing — Maya obtains warrant,1.75,INT,DAY,Downtown Courthouse,"200 Civic Center Dr, Port Merritt, CA",2026-03-11,08:30,14:00,Maya Chen,Courtroom lock-off cameras,Completed
+SCH-010,16,James chased across dock,3,EXT,DAY,Pier 9 Warehouse,"9 Pier Lane, Port Merritt, CA",2026-03-12,07:00,17:30,"James Okafor, Rico Delgado","Stunt rigging, Technocrane",Completed
+SCH-011,18,Maya and James argue in inn hallway,1.5,INT,NIGHT,Cliffside Inn,"44 Ocean Bluff Rd, Port Merritt, CA",2026-03-13,17:00,22:00,"Maya Chen, James Okafor",,Completed
+SCH-012,20,Lena delivers cryptic message,0.875,INT,DAY,Cliffside Inn,"44 Ocean Bluff Rd, Port Merritt, CA",2026-03-14,09:00,12:30,"Lena Voss, Maya Chen","Single camera, practical window light",Completed
+SCH-013,22,All-night surveillance — warehouse stakeout,2.5,EXT,NIGHT,Pier 9 Warehouse,"9 Pier Lane, Port Merritt, CA",2026-03-15,06:00,20:00,"Maya Chen, James Okafor","Thermal camera, generator, two-unit lighting",Scheduled
+SCH-014,24,Rain-soaked confession on promenade,1.25,EXT,NIGHT,Harbor Promenade,"100 Harbor Way, Port Merritt, CA",2026-03-16,19:00,23:00,Maya Chen,"Rain towers, wet-down truck",Scheduled
+SCH-015,26,Courthouse — preliminary hearing,2,INT,DAY,Downtown Courthouse,"200 Civic Center Dr, Port Merritt, CA",2026-03-17,07:30,15:00,"Maya Chen, James Okafor, Lena Voss",Multi-camera courtroom setup,Scheduled
+SCH-016,28,Maya breaks into warehouse office,1.75,INT,NIGHT,Pier 9 Warehouse,"9 Pier Lane, Port Merritt, CA",2026-03-18,18:30,23:45,Maya Chen,"SnorriCam, lock-pick props",Scheduled
+SCH-017,30,Coast Guard intercept — radio room,1,INT,DAY,Harbor Authority Building,"50 Coast Guard Rd, Port Merritt, CA",2026-03-19,08:00,12:00,James Okafor,Practical radio equipment,Scheduled
+SCH-018,32,Maya confronts harbor master,1.5,EXT,DAY,Harbor Promenade,"100 Harbor Way, Port Merritt, CA",2026-03-20,10:00,15:30,Maya Chen,Boat-to-shore intercut prep,Scheduled
+SCH-019,47,Climactic dock confrontation — fire exchange,4.5,EXT,DAY,Pier 9 Warehouse,"9 Pier Lane, Port Merritt, CA",2026-03-21,07:00,19:30,"Maya Chen, James Okafor, Rico Delgado","Technocrane, squib hits, fire safety officer on set",Scheduled
+SCH-020,33,Aftermath — Maya surveys damage,0.5,EXT,DAY,Pier 9 Warehouse,"9 Pier Lane, Port Merritt, CA",2026-03-23,08:00,10:30,Maya Chen,Smoke machine residue cleanup before shoot,Scheduled
+SCH-021,35,James tends wounds at inn,1.25,INT,NIGHT,Cliffside Inn,"44 Ocean Bluff Rd, Port Merritt, CA",2026-03-24,17:30,21:00,"James Okafor, Maya Chen","Medical practicals, warm tungsten",Scheduled
+SCH-022,37,Lena's betrayal revealed — terrace,2,EXT,DAY,Cliffside Inn,"44 Ocean Bluff Rd, Port Merritt, CA",2026-03-25,09:00,14:30,"Lena Voss, Maya Chen","Wind machine, cliff-edge safety harness",Hold
+SCH-023,39,Evidence locker break-in,1.5,INT,NIGHT,Downtown Courthouse,"200 Civic Center Dr, Port Merritt, CA",2026-03-26,20:00,01:30,Maya Chen,After-hours permit required; minimal crew,Scheduled
+SCH-024,41,Harbor festival crowd — Maya spots suspect,1,EXT,DAY,Harbor Promenade,"100 Harbor Way, Port Merritt, CA",2026-03-27,11:00,16:00,Maya Chen,Crowd control 80 BG; long lens surveillance look,Scheduled
+SCH-025,31,Maya's final monologue — cliff overlook,1.75,EXT,DAY,Cliffside Inn,"44 Ocean Bluff Rd, Port Merritt, CA",2026-04-02,06:30,11:00,Maya Chen,Golden hour; drone B-camera,Scheduled
+SCH-026,43,Coast Guard briefing room,0.875,INT,DAY,Harbor Authority Building,"50 Coast Guard Rd, Port Merritt, CA",2026-04-03,09:00,12:00,"James Okafor, Maya Chen",Projection practicals,Scheduled
+SCH-027,44,James final scene — surrender at courthouse,2.25,EXT,DAY,Downtown Courthouse,"200 Civic Center Dr, Port Merritt, CA",2026-04-08,08:00,14:00,"James Okafor, Maya Chen",Press crowd 40 BG; podium mic practical,Scheduled
+SCH-028,45,Closing wide — lighthouse beam sweeps harbor,0.375,EXT,NIGHT,Harbor Promenade,"100 Harbor Way, Port Merritt, CA",2026-04-09,20:00,22:30,,"Drone, lighthouse practical coordination",Scheduled
+SCH-029,5,Maya room — unpacking evidence,0.625,INT,NIGHT,Cliffside Inn,"44 Ocean Bluff Rd, Port Merritt, CA",2026-03-04,20:00,22:15,Maya Chen,Practical lamp only,Completed
+SCH-030,7,James phone booth call,0.5,EXT,NIGHT,Harbor Promenade,"100 Harbor Way, Port Merritt, CA",2026-03-05,21:00,23:00,James Okafor,Period phone booth practical,Completed
+SCH-031,11,Warehouse exterior — guard patrol,0.375,EXT,NIGHT,Pier 9 Warehouse,"9 Pier Lane, Port Merritt, CA",2026-03-07,22:00,23:30,,Night vision B-camera test,Completed
+SCH-032,15,Maya researches in courthouse library,1,INT,DAY,Downtown Courthouse,"200 Civic Center Dr, Port Merritt, CA",2026-03-08,10:00,13:00,Maya Chen,Quiet set; library archive props,Completed
+SCH-033,17,Stunt fall from loading dock,0.5,EXT,DAY,Pier 9 Warehouse,"9 Pier Lane, Port Merritt, CA",2026-03-12,15:00,17:00,Rico Delgado,"Air ram, stunt pads, medic on set",Completed
+SCH-034,19,Inn bar — Maya drinks alone,0.75,INT,NIGHT,Cliffside Inn,"44 Ocean Bluff Rd, Port Merritt, CA",2026-03-13,22:30,00:30,Maya Chen,Bar practical neon,Completed
+SCH-035,21,Harbor master office — records search,1.125,INT,DAY,Harbor Authority Building,"50 Coast Guard Rd, Port Merritt, CA",2026-03-14,13:00,16:30,Maya Chen,Filing cabinet practicals,Completed

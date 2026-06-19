@@ -1,0 +1,29 @@
+budget_id,line_type,department,account_code,description,budgeted_amount,actual_amount,variance,currency,as_of_date,notes
+BUD-001,department_line,Above the Line,1100,Producer fees,450000,425000,-25000,USD,2026-03-15,Under budget due to deferred bonus
+BUD-002,department_line,Above the Line,1200,Director fee,600000,600000,0,USD,2026-03-15,
+BUD-003,department_line,Cast,2100,Lead cast — Maya Chen,380000,285000,-95000,USD,2026-03-15,Partial shoot; 15 of 22 days completed
+BUD-004,department_line,Cast,2110,Supporting cast — James Okafor,175000,140000,-35000,USD,2026-03-15,
+BUD-005,department_line,Cast,2120,Day players and featured background,95000,62000,-33000,USD,2026-03-15,
+BUD-006,department_line,Camera,3200,Camera department labor and rental,310000,298500,-11500,USD,2026-03-15,Includes Steadicam package
+BUD-007,department_line,Locations,4100,Location fees and permits,220000,247800,27800,USD,2026-03-15,OVER BUDGET — Pier 9 overrun and courthouse rush permit
+BUD-008,department_line,Art,3300,Set construction and dressing,185000,172400,-12600,USD,2026-03-15,
+BUD-009,department_line,Wardrobe,3400,Costume purchase and rental,78000,71500,-6500,USD,2026-03-15,
+BUD-010,department_line,Sound,3500,Production sound labor and equipment,92000,88900,-3100,USD,2026-03-15,
+BUD-011,department_line,Transportation,4200,Picture vehicles and cast transportation,145000,,,USD,2026-03-15,Actuals pending — fleet invoice not received
+BUD-012,department_line,Post,5100,Editorial and color,260000,,,USD,2026-03-15,Post not yet commenced
+BUD-013,department_line,Post,5110,VFX vendor — harbor storm sequence,340000,,,USD,2026-03-15,Contract signed; no invoices yet
+BUD-014,department_line,Insurance,6100,Production insurance package,88000,88000,0,USD,2026-03-15,Includes E&O rider
+BUD-015,department_line,Miscellaneous,7100,Petty cash and unforeseen,35000,,,USD,2026-03-15,
+BUD-016,department_line,Stunts,2150,Stunt coordinator and performers,120000,98500,-21500,USD,2026-03-15,Dock chase sequence partially complete
+BUD-017,top_sheet_rollup,,1000,Above the Line Total,1050000,1025000,-25000,USD,2026-03-15,Rollup — producers and director
+BUD-018,top_sheet_rollup,,2000,Below the Line Total,1890000,1657600,-232400,USD,2026-03-15,Rollup — excludes post actuals pending
+BUD-019,top_sheet_rollup,,9000,Grand Total (incl. contingency),3200000,2682600,-517400,USD,2026-03-15,Partial production spend; post and contingency largely undrawn
+BUD-020,contingency,Production,8000,Production contingency (5%),160000,42000,-118000,USD,2026-03-15,Partially drawn for Pier 9 overrun and weather hold
+BUD-021,bond_fee,Financing,8100,Completion bond fee (2.5%),80000,0,-80000,USD,2026-03-15,Not yet invoiced — due at picture lock
+BUD-022,bond_fee,Financing,8110,Completion bond setup and monitoring,25000,25000,0,USD,2026-03-15,Paid at production start
+BUD-023,department_line,Lighting,3210,Gaffer labor and lighting package,175000,168200,-6800,USD,2026-03-15,
+BUD-024,department_line,Grip,3220,Key grip labor and rigging,130000,127500,-2500,USD,2026-03-15,Crane days on Pier 9
+BUD-025,department_line,Catering,4300,Cast and crew meals,112000,98400,-13600,USD,2026-03-15,18 shoot days catered to date
+BUD-026,department_line,Accounting,6200,Production accountant and payroll,48000,36000,-12000,USD,2026-03-15,
+BUD-027,department_line,Legal,6300,Entertainment counsel and clearances,65000,58200,-6800,USD,2026-03-15,Location agreements and talent deals
+BUD-028,department_line,Visual Effects,5120,On-set VFX supervision,55000,41200,-13800,USD,2026-03-15,On-set only; vendor post-VFX in BUD-013

@@ -1,0 +1,11 @@
+contract_id,talent_name,role,union,max_work_hours_per_day,max_consecutive_days,stunt_work_permitted,intimacy_coordinator_required,exclusivity_start,exclusivity_end,overtime_rate_multiplier,base_day_rate,travel_days_included,rest_period_hours,notes
+CON-001,Maya Chen,Detective Alana Reeves,SAG-AFTRA,10,5,With Coordinator,No,2026-02-15,2026-05-30,1.5,12000,2,12,Stunt double approved for dock chase; no firearms live fire
+CON-002,James Okafor,Marcus Hale,SAG-AFTRA,12,6,Yes,No,2026-02-20,2026-04-30,1.5,7500,1,10,Dock chase stunt sequence approved in rider B
+CON-003,Lena Voss,Innkeeper Sylvia Marsh,SAG-AFTRA,10,4,No,No,2026-03-01,,1.5,2800,0,12,Day player deal; exclusivity end TBD — local hire
+CON-004,Rico Delgado,Dock Enforcer / Stunt Performer,SAG-AFTRA,12,8,With Coordinator,No,2026-03-01,2026-03-31,2.0,1800,0,10,
+CON-005,Patricia Ng,Judge Harrington,SAG-AFTRA,8,2,No,No,2026-03-10,2026-03-20,1.5,1500,0,12,One-day courthouse scenes 14 and 26
+CON-006,Harbor BG Tier-1,Background — Harbor Festival,SAG-AFTRA,10,1,No,No,2026-03-27,2026-03-27,,200,0,12,Group deal; no individual overtime — batch payroll
+CON-007,Young Maya stand-in,Alana Reeves age 10,SAG-AFTRA,8,3,No,No,2026-03-01,2026-03-15,1.5,900,0,14,Minor; studio teacher required; Scene 8 not yet scheduled
+CON-008,Maya Chen stand-in,Photo double — Detective Reeves,Non-union,12,10,Yes,No,2026-03-01,2026-04-15,1.25,450,0,10,Coverage for wide shots and lighting rehearsals
+CON-009,Dr. Helen Park,Medical Examiner,SAG-AFTRA,8,1,No,No,2026-03-18,2026-03-18,1.5,1200,0,12,Single-scene cameo; cut from current stripboard but contract executed
+CON-010,Maya Chen,Detective Alana Reeves — ADR/Looping,SAG-AFTRA,4,2,No,No,2026-05-01,2026-05-15,1.5,6000,0,12,Post-production looping rider separate from principal photography
